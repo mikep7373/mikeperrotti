@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Reveal-on-scroll only engages when scripting is available, so a failed
+         or blocked main.js can never leave the page invisible. -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <title>Page not found | Mike Perrotti</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+
+  <body>
+    <main id="main">
+      <section class="hero" style="min-height: 100vh; display: grid; place-items: center">
+        <div class="wrap wrap--narrow center">
+          <svg width="64" height="64" viewBox="0 0 32 32" fill="none" stroke="#2E5E7E" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="margin: 0 auto 1.5rem">
+            <circle cx="9.5" cy="16" r="6" />
+            <circle cx="9.5" cy="16" r="2.2" fill="#FFC93C" stroke="none" />
+            <path d="M15.5 16 H28" /><path d="M23 16 v4.5" /><path d="M27 16 v3.5" />
+          </svg>
+          <p class="eyebrow" style="justify-content: center">404</p>
+          <h1>This one doesn't unlock anything.</h1>
+          <p class="lead">
+            The page you're after has moved or never existed. Here's the way back in.
+          </p>
+          <div class="btn-row" style="justify-content: center">
+            <a class="btn" href="/">Back to the homepage</a>
+            <a class="btn btn--secondary" href="/book.html">Book Mike</a>
+          </div>
+          <p class="subtle" style="margin-top: 2rem">
+            Looking for something specific?
+            <a href="mailto:hello@mikeperrotti.com">hello@mikeperrotti.com</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

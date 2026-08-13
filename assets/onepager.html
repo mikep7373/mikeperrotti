@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mike Perrotti Speaker One-Pager</title>
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Source for mike-perrotti-speaker-onepager.pdf.
+         Re-render after edits:
+         "Google Chrome" --headless --print-to-pdf=assets/mike-perrotti-speaker-onepager.pdf \
+           --no-pdf-header-footer assets/onepager.html                                       */
+
+      @page {
+        size: letter;
+        margin: 0;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        background: #fff;
+        color: #1f2a33;
+        font-family: "Inter", -apple-system, sans-serif;
+        font-size: 9.1pt;
+        line-height: 1.4;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .sheet {
+        width: 8.5in;
+        height: 11in;
+        padding: 0.45in 0.55in 0.4in;
+        display: flex;
+        flex-direction: column;
+      }
+
+      h1, h2, h3 {
+        font-family: "Fraunces", Georgia, serif;
+        color: #2e5e7e;
+        margin: 0;
+        letter-spacing: -0.015em;
+      }
+
+      /* --- Masthead --- */
+      .top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 0.4in;
+        padding-bottom: 14pt;
+        border-bottom: 2.5pt solid #ffc93c;
+      }
+
+      .name { font-size: 25pt; line-height: 1.05; }
+
+      .role {
+        margin-top: 5pt;
+        font-size: 8.4pt;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #55636e;
+      }
+
+      .contact {
+        text-align: right;
+        font-size: 8.6pt;
+        line-height: 1.6;
+        color: #55636e;
+        white-space: nowrap;
+      }
+      .contact b { display: block; color: #2e5e7e; font-size: 9pt; }
+
+      .mark { width: 46px; height: 46px; margin-bottom: 6pt; }
+
+      /* --- Hook --- */
+      .hook {
+        margin: 13pt 0 0;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 14.5pt;
+        line-height: 1.3;
+        color: #2e5e7e;
+      }
+
+      .blurb { margin: 8pt 0 0; max-width: 6.6in; color: #35424d; }
+
+      /* --- Columns --- */
+      .cols {
+        display: grid;
+        grid-template-columns: 1.45fr 1fr;
+        gap: 20pt;
+        margin-top: 16pt;
+        flex: 1;
+      }
+
+      h2 {
+        font-family: "Inter", sans-serif;
+        font-size: 8pt;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: #2e5e7e;
+        padding-bottom: 4pt;
+        border-bottom: 1pt solid #dcebf6;
+        margin-bottom: 9pt;
+      }
+
+      h2 + h2, section + section { margin-top: 13pt; }
+
+      .talk { margin-bottom: 8pt; }
+      .talk h3 { font-size: 10.4pt; line-height: 1.25; }
+      .talk p { margin: 2pt 0 0; color: #55636e; font-size: 9pt; }
+
+      ul { margin: 0; padding-left: 12pt; }
+      li { margin-bottom: 3pt; color: #35424d; }
+      li::marker { color: #ffc93c; }
+
+      .fact { display: flex; gap: 6pt; margin-bottom: 5pt; }
+      .fact b { flex: 0 0 62pt; color: #2e5e7e; font-size: 8.6pt; }
+      .fact span { color: #55636e; font-size: 8.8pt; }
+
+      .photo {
+        width: 100%;
+        height: 1.4in;
+        border: 1pt dashed #a9c6da;
+        border-radius: 6pt;
+        background: linear-gradient(150deg, #eff6fb, #e3eff8);
+        display: flex;
+        align-items: flex-end;
+        padding: 8pt;
+        margin-bottom: 11pt;
+        color: #2e5e7e;
+        font-size: 7.6pt;
+        line-height: 1.35;
+      }
+
+      .quote {
+        margin-top: 11pt;
+        padding: 8pt 10pt;
+        background: #eff6fb;
+        border-left: 2.5pt solid #ffc93c;
+        border-radius: 3pt;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 9.6pt;
+        line-height: 1.35;
+        color: #2e5e7e;
+      }
+      .quote span {
+        display: block;
+        margin-top: 5pt;
+        font-family: "Inter", sans-serif;
+        font-size: 7.8pt;
+        color: #55636e;
+      }
+
+      /* --- Footer --- */
+      .foot {
+        margin-top: 12pt;
+        padding-top: 9pt;
+        border-top: 1pt solid #dcebf6;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16pt;
+        font-size: 8.6pt;
+        color: #55636e;
+      }
+
+      .cta {
+        padding: 7pt 15pt;
+        background: #ffc93c;
+        border-radius: 999px;
+        color: #1f2a33;
+        font-weight: 700;
+        font-size: 9pt;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sheet">
+      <header class="top">
+        <div>
+          <svg class="mark" viewBox="0 0 32 32" fill="none" stroke="#2E5E7E" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="9.5" cy="16" r="6" />
+            <circle cx="9.5" cy="16" r="2.2" fill="#FFC93C" stroke="none" />
+            <path d="M15.5 16 H28" /><path d="M23 16 v4.5" /><path d="M27 16 v3.5" />
+          </svg>
+          <h1 class="name">Mike Perrotti</h1>
+          <p class="role">Educator · Keynote Speaker · Consultant</p>
+        </div>
+        <div class="contact">
+          <b>hello@mikeperrotti.com</b>
+          mikeperrotti.com<br />
+          Manchester, Connecticut<br />
+          Travels throughout New England
+        </div>
+      </header>
+
+      <p class="hook">Connection is the key to every classroom.</p>
+
+      <p class="blurb">
+        Mike Perrotti is a Connecticut educator who left the business world for the
+        classroom and now helps schools build the student relationships that drive
+        engagement, behavior, and learning. <b>He is still in a school building
+        every day</b>, which means everything he tells your staff, he tried this
+        year.
+      </p>
+
+      <div class="cols">
+        <div>
+          <section>
+            <h2>Signature talks</h2>
+
+            <div class="talk">
+              <h3>The Key to the Classroom: Why Connection Comes First</h3>
+              <p>
+                Why every locked door in education — disengagement, behavior,
+                absenteeism, achievement gaps — opens from the relationship side, and
+                what that means for Monday.
+              </p>
+            </div>
+
+            <div class="talk">
+              <h3>Minecraft, School Stores, and Belonging: Building Programs Students Run To</h3>
+              <p>
+                Two programs built from nothing in a real middle school, and the
+                pattern underneath them that works in any building, on any budget.
+              </p>
+            </div>
+
+            <div class="talk">
+              <h3>The First Five Minutes: Small Moves That Change Student Relationships</h3>
+              <p>
+                Relationships are built in the doorway, not at an assembly. A talk
+                teachers can act on before lunch.
+              </p>
+            </div>
+          </section>
+
+          <section>
+            <h2>What audiences leave with</h2>
+            <ul>
+              <li>A language for why connection isn't a "soft" priority</li>
+              <li>Relationship moves that survive a real schedule and 120 students</li>
+              <li>How leaders make connection a system, not a personality trait</li>
+              <li>Permission to believe the work is worth their energy</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>Background</h2>
+            <div class="fact"><b>Current role</b><span>Business Educator at Illing Middle School, Manchester Public Schools, CT</span></div>
+            <div class="fact"><b>Education</b><span>M.Ed., University of Bridgeport · Ed. Leadership cert. in progress, CCSU</span></div>
+            <div class="fact"><b>Also taught</b><span>Middlesex Community College · Central Connecticut State University</span></div>
+            <div class="fact"><b>Programs built</b><span>Student-run school store &amp; financial literacy club · Minecraft SEL summer program · Central U Scholars (8th grade college readiness)</span></div>
+          </section>
+        </div>
+
+        <div>
+          <div class="photo">
+            <!-- Swap for the headshot after the photo shoot:
+                 <img src="mike-headshot.jpg" alt="Mike Perrotti" /> -->
+            Headshot: warm, direct to camera, real classroom setting.
+          </div>
+
+          <section>
+            <h2>Booking details</h2>
+            <div class="fact"><b>Formats</b><span>45 / 60 / 90-min keynote · half-day &amp; full-day workshops · virtual</span></div>
+            <div class="fact"><b>Audience</b><span>No minimum or maximum</span></div>
+            <div class="fact"><b>A/V</b><span>Lavalier or handheld mic, projector or large display with HDMI. Brings own laptop and clicker.</span></div>
+            <div class="fact"><b>Travel</b><span>Drivable throughout CT &amp; New England; arranged beyond</span></div>
+            <div class="fact"><b>Lead time</b><span>6–8 weeks preferred; shorter often possible</span></div>
+            <div class="fact"><b>Fees</b><span>Scaled to format, travel, and organization type. Realistic pricing for public schools.</span></div>
+          </section>
+
+          <section>
+            <h2>Best fit for</h2>
+            <p style="margin: 0; color: #55636e; font-size: 8.8pt">
+              District convocations and opening days, education conferences, staff
+              PD days, new-teacher induction, SEL and student
+              engagement events
+            </p>
+          </section>
+
+          <div class="quote">
+            Testimonial slot: add one line from an event organizer here before this
+            sheet goes out.
+            <span>Name, Role, School or District</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <div>
+          <b style="color: #2e5e7e">Book Mike:</b> mikeperrotti.com/book ·
+          hello@mikeperrotti.com
+        </div>
+        <div class="cta">Connection changes everything.</div>
+      </footer>
+    </div>
+  </body>
+</html>
